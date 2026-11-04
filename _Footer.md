@@ -1,0 +1,1 @@
+MALT is open source under the [MIT License](https://github.com/Division4Studios/multi-agent-local-team/blob/dev/LICENSE). Report vulnerabilities [privately](https://github.com/Division4Studios/multi-agent-local-team/security/advisories/new), never in the wiki or an issue.
