@@ -27,7 +27,8 @@ Code under review can try to talk to the reviewer. MALT keeps repository text ou
 
 ## Get involved
 
-- 💬 [Discussions](https://github.com/Division4Studios/multi-agent-local-team/discussions): questions and ideas
+- 💬 [Discord](https://discord.gg/DwSpsGjvFY): chat, help, ideas, development and office hours
+- ❓ [Discussions → Q&A](https://github.com/Division4Studios/multi-agent-local-team/discussions/categories/q-a): questions with searchable answers
 - 🐛 [Issues](https://github.com/Division4Studios/multi-agent-local-team/issues/new/choose): bugs, wrong verdicts, features, rule proposals
 - 🗺️ [Roadmap](https://github.com/users/Division4Studios/projects/12)
 - 🤝 [Contributing](https://github.com/Division4Studios/multi-agent-local-team/blob/dev/CONTRIBUTING.md), including how to [sign your commits](https://github.com/Division4Studios/multi-agent-local-team/blob/dev/CONTRIBUTING.md#signing-your-commits)

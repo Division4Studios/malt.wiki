@@ -14,4 +14,5 @@
 - [Security](https://github.com/Division4Studios/multi-agent-local-team/blob/dev/SECURITY.md)
 - [Repository settings](https://github.com/Division4Studios/multi-agent-local-team/blob/dev/docs/repository-settings.md)
 - [Roadmap](https://github.com/users/Division4Studios/projects/12)
-- [Discussions](https://github.com/Division4Studios/multi-agent-local-team/discussions)
+- [Discord](https://discord.gg/DwSpsGjvFY)
+- [Discussions (Q&A)](https://github.com/Division4Studios/multi-agent-local-team/discussions/categories/q-a)
